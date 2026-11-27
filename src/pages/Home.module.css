@@ -1,0 +1,85 @@
+.home {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.hero {
+  background-color: #161a23;
+  border: 1px solid #2c313c;
+  border-radius: 12px;
+  padding: 48px 24px;
+  margin-bottom: 40px;
+}
+
+.titulo {
+  color: #ffe81f;
+  font-size: 2.3rem;
+  margin-bottom: 16px;
+}
+
+.subtitulo {
+  color: #c5c6c7;
+  font-size: 1.1rem;
+  max-width: 680px;
+  margin: 0 auto 28px auto;
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.botao {
+  display: inline-block;
+  background-color: #ffe81f;
+  color: #0b0c10;
+  font-weight: bold;
+  padding: 12px 28px;
+  border-radius: 6px;
+  transition: opacity 0.2s;
+}
+
+.botao:hover {
+  opacity: 0.85;
+}
+
+.destaques {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.caixa {
+  background-color: #161a23;
+  border: 1px solid #2c313c;
+  border-radius: 8px;
+  padding: 20px;
+  width: 290px;
+}
+
+ 
+
+.caixa h3 {
+  color: red ;
+  margin-bottom: 8px;
+}
+
+.caixa p {
+  color: #b8c0cc;
+  font-size: 0.92rem;
+}
+
+.caixaBom h3,
+.caixaBom p {
+  color: #3b5bdb;
+}
+
+.caixaSombrio h3,
+.caixaSombrio p {
+  color: red;
+}

@@ -1,0 +1,73 @@
+.card {
+  background-color: #161a23;
+  border: 1px solid #2c313c;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+ transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.bom:hover {
+  border-color: #3b5bdb;
+  box-shadow: 0 0 14px rgba(59, 91, 219, 0.5);
+}
+
+.sombrio:hover {
+  border-color: #e03131;
+  box-shadow: 0 0 14px rgba(224, 49, 49, 0.5);
+}
+
+.imagem {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.conteudo {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nome {
+  color: #ffe81f;
+  font-size: 1.4rem;
+}
+
+.titulo {
+  color: #66fcf1;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.info {
+  font-size: 0.9rem;
+  color: #d5d8dc;
+}
+
+.descricao {
+  font-size: 0.92rem;
+  color: #b8c0cc;
+  margin: 8px 0;
+}
+
+.habilidadesBox {
+  border-top: 1px solid #2c313c;
+  padding-top: 10px;
+  font-size: 0.9rem;
+}
+
+.lista {
+  margin-top: 6px;
+  padding-left: 18px;
+  color: #e2e6ec;
+}
